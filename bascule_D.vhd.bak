@@ -1,0 +1,22 @@
+library ieee;
+use ieee.std_logic_1164.all;
+use Ieee.numeric_std.all;
+-------- entité -------------
+entity bascule_d is
+    Port ( 
+           CLK,D,PR,CLR  : in std_logic_vector(15 downto 0);  
+           Q,Qbarre : out std_logic_vector(15 downto 0)                       
+           );
+end bascule_d;
+----------------------------------
+---------- Architecture ----------
+ architecture behavior of bascule_d is  
+component bascule_jlk is
+    Port ( 
+           H,J,K,PR,CLR  : in std_logic_vector(15 downto 0);  
+           Q,Qbarre : out std_logic_vector(15 downto 0)                       
+           );
+end component;
+ begin  
+ bascule_D : bascule_jlk port map(J =>D,H => CLK,J => not D,Q,Qbarre);
+ end behavior;

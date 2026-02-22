@@ -1,0 +1,27 @@
+library ieee;
+use ieee.std_logic_1164.all;
+use Ieee.numeric_std.all;
+-------- entité -------------
+entity bascule_jlk is
+    Port ( 
+           H,J,K,PR,CLR  : in std_logic_vector(15 downto 0);  
+           Q,Qbarre : out std_logic_vector(15 downto 0)                       
+           );
+end bascule_jlk;
+----------------------------------
+---------- Architecture ----------
+ architecture behavior of bascule_jlk is 
+component nandgate is
+port ( A : in std_logic;  
+       B : in std_logic;
+       C : in std_logic;
+       S : out std_logic);
+ end component;
+
+signal Z,Y: std_logic;
+ begin  
+ result_nandgate1 : nandgate port map(A =>J,B => H,C => Qbarre,S => Z);
+result_nandgate2 : nandgate port map(A =>Q,B => H,C => K,S => Y);
+result_nandgate3 : nandgate port map(A =>PR,B => Z,C => Qbarre,S => Q);
+result_nandgate4 : nandgate port map(A =>Q,B => Y,C => CLR,S => Qbarre);
+ end behavior;

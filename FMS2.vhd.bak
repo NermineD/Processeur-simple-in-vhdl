@@ -1,0 +1,184 @@
+library IEEE;
+use IEEE.STD_LOGIC_1164.ALL;
+use IEEE.NUMERIC_STD.ALL;
+
+entity FSM2 is
+    Port (
+        reset     : in  std_logic;
+        clk       : in  std_logic;
+        opcode    : in  std_logic_vector(3 downto 0);
+        acc_z     : in  std_logic;
+        acc_15    : in  std_logic;
+        acc_id    : out std_logic;
+        pc_id     : out std_logic;
+        ir_id     : out std_logic;
+        acc_oe    : out std_logic;
+        alufs     : out std_logic_vector(3 downto 0);
+        SelA      : out std_logic;
+        SelB      : out std_logic;
+        RnW       : out std_logic
+    );
+end FSM2;
+
+architecture FSM of FSM2 is
+    type state_type is (
+        FETCH1, FETCH2, DECODE,
+        LDA1, LDA2,
+        ADD1, ADD2,
+        SUB1, SUB2,
+        STO1, STO2,
+        JMP1, JMP2,
+        JGE1, JGE2,
+        JNE1, JNE2,
+        STP
+    );
+    signal state, next_state : state_type := FETCH1;
+begin
+
+    -- State register
+    process(clk, reset)
+    begin
+        if reset = '1' then
+            state <= FETCH1;
+        elsif rising_edge(clk) then
+            state <= next_state;
+        end if;
+    end process;
+
+    -- Next state logic
+    process(state, opcode, acc_z, acc_15)
+    begin
+        case state is
+            when FETCH1 => next_state <= FETCH2;
+            when FETCH2 => next_state <= DECODE;
+
+            when DECODE =>
+                case opcode is
+                    when "0000" => next_state <= LDA1;
+                    when "0010" => next_state <= ADD1;
+                    when "0011" => next_state <= SUB1;
+                    when "0001" => next_state <= STO1;
+                    when "0100" => next_state <= JMP1;
+                    when "0101" => next_state <= JGE1;
+                    when "0110" => next_state <= JNE1;
+                    when "0111" => next_state <= STP;
+                    when others => next_state <= FETCH1;
+                end case;
+
+            when LDA1 => next_state <= LDA2;
+            when LDA2 => next_state <= FETCH1;
+
+            when ADD1 => next_state <= ADD2;
+            when ADD2 => next_state <= FETCH1;
+
+            when SUB1 => next_state <= SUB2;
+            when SUB2 => next_state <= FETCH1;
+
+            when STO1 => next_state <= STO2;
+            when STO2 => next_state <= FETCH1;
+
+            when JMP1 => next_state <= JMP2;
+            when JMP2 => next_state <= FETCH1;
+
+            when JGE1 => next_state <= JGE2;
+            when JGE2 => next_state <= FETCH1;
+
+            when JNE1 => next_state <= JNE2;
+            when JNE2 => next_state <= FETCH1;
+
+            when STP => next_state <= STP;
+
+            when others => next_state <= FETCH1;
+        end case;
+    end process;
+
+    -- Output logic
+    process(state, acc_z, acc_15)
+    begin
+        -- default values
+        RnW    <= '0';
+        SelA   <= '0';
+        SelB   <= '0';
+        pc_id  <= '0';
+        ir_id  <= '0';
+        acc_id <= '0';
+        acc_oe <= '0';
+        alufs  <= "0000";
+
+        case state is
+            -- FETCH cycle
+            when FETCH1 =>
+                RnW   <= '1';
+                SelA  <= '0';
+                SelB  <= '0';
+                pc_id <= '1';
+            when FETCH2 =>
+                ir_id <= '1';
+
+            -- LDA
+            when LDA1 =>
+                SelA  <= '1';
+                SelB  <= '1';
+            when LDA2 =>
+                acc_id <= '1';
+                alufs  <= "0000";
+
+            -- ADD
+            when ADD1 =>
+                SelA  <= '1';
+                SelB  <= '1';
+            when ADD2 =>
+                acc_id <= '1';
+                acc_oe <= '1';
+                alufs  <= "0010";
+
+            -- SUB
+            when SUB1 =>
+                SelA  <= '1';
+                SelB  <= '1';
+            when SUB2 =>
+                acc_id <= '1';
+                acc_oe <= '1';
+                alufs  <= "0001";
+
+            -- STO
+            when STO1 =>
+                SelA <= '1';
+            when STO2 =>
+                RnW    <= '0';
+                acc_oe <= '1';
+
+            -- JMP
+            when JMP1 =>
+                SelA <= '1';
+            when JMP2 =>
+                pc_id <= '1';
+
+            -- JGE
+            when JGE1 =>
+                SelA <= '1';
+            when JGE2 =>
+                if acc_15 = '0' then
+                    pc_id <= '1';
+                end if;
+
+            -- JNE
+            when JNE1 =>
+                SelA <= '1';
+            when JNE2 =>
+                if acc_z = '1' then
+                    pc_id <= '1';
+                end if;
+
+            -- STP
+            when STP =>
+                null;
+
+            -- Catch any missing state
+            when others =>
+                null;
+        end case;
+    end process;
+
+end FSM;
+

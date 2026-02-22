@@ -1,0 +1,234 @@
+C:/Users/amel/Desktop/semestre2/vhdl/globale.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/amel/Desktop/semestre2/vhdl/globale.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity Processor
+-- Compiling architecture Behavioral of Processor
+
+} {} {}} C:/Users/amel/Desktop/semestre2/vhdl/machine_detat.vhd {0 {vcom -work work -2002 -explicit -stats=none C:/Users/amel/Desktop/semestre2/vhdl/machine_detat.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity machine
+-- Compiling architecture control_arch of machine
+** Error: C:/Users/amel/Desktop/semestre2/vhdl/machine_detat.vhd(109): near ";": syntax error
+** Error: C:/Users/amel/Desktop/semestre2/vhdl/machine_detat.vhd(141): VHDL Compiler exiting
+
+} {9.0 11.0} {}} C:/Users/amel/Desktop/semestre2/vhdl/registre_accumulateur.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/amel/Desktop/semestre2/vhdl/registre_accumulateur.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity Accumulateur
+-- Compiling architecture Behavioral of Accumulateur
+
+} {} {}} C:/Users/amel/Desktop/semestre2/vhdl/machine2.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/amel/Desktop/semestre2/vhdl/machine2.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity control
+-- Compiling architecture Behavioral of control
+
+} {} {}} C:/Users/amel/Desktop/semestre2/vhdl/globale1.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/amel/Desktop/semestre2/vhdl/globale1.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity Processor
+-- Compiling architecture Behavioral of Processor
+
+} {} {}} C:/Users/amel/Desktop/semestre2/vhdl/bascule_jlk.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/amel/Desktop/semestre2/vhdl/bascule_jlk.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity bascule_jlk
+-- Compiling architecture behavior of bascule_jlk
+
+} {} {}} C:/Users/amel/Desktop/semestre2/vhdl/machine3.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/amel/Desktop/semestre2/vhdl/machine3.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity control_unit2
+-- Compiling architecture Behavioral of control_unit2
+
+} {} {}} C:/Users/amel/Desktop/semestre2/vhdl/RAM.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/amel/Desktop/semestre2/vhdl/RAM.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity RAM
+-- Compiling architecture Behavioral of RAM
+
+} {} {}} C:/Users/amel/Desktop/semestre2/vhdl/globale2.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/amel/Desktop/semestre2/vhdl/globale2.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity Processor1
+-- Compiling architecture Behavioral of Processor1
+
+} {} {}} C:/Users/amel/Desktop/semestre2/vhdl/test.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/amel/Desktop/semestre2/vhdl/test.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity tb_Processor
+-- Compiling architecture sim of tb_Processor
+-- Loading entity Processor1
+
+} {} {}} C:/Users/amel/Desktop/semestre2/vhdl/multiplexeur.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/amel/Desktop/semestre2/vhdl/multiplexeur.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity muxA
+-- Compiling architecture comp_mux of muxA
+
+} {} {}} C:/Users/amel/Desktop/semestre2/vhdl/multiplexeur2.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/amel/Desktop/semestre2/vhdl/multiplexeur2.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity muxB
+-- Compiling architecture comp_muxB of muxB
+
+} {} {}} C:/Users/amel/Desktop/semestre2/vhdl/bascule_D.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/amel/Desktop/semestre2/vhdl/bascule_D.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity bascule_d
+-- Compiling architecture behavior of bascule_d
+
+} {} {}} C:/Users/amel/Desktop/semestre2/vhdl/UAL.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/amel/Desktop/semestre2/vhdl/UAL.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity ual
+-- Compiling architecture Behavioral of ual
+
+} {} {}} C:/Users/amel/Desktop/semestre2/vhdl/decodeur.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/amel/Desktop/semestre2/vhdl/decodeur.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity decoder
+-- Compiling architecture Behavioral of decoder
+
+} {} {}} C:/Users/amel/Desktop/semestre2/vhdl/simple_connect.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/amel/Desktop/semestre2/vhdl/simple_connect.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity simple_connect
+-- Compiling architecture Structural of simple_connect
+
+} {} {}} C:/Users/amel/Desktop/semestre2/vhdl/FSM.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/amel/Desktop/semestre2/vhdl/FSM.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity control_unit
+-- Compiling architecture fsm of control_unit
+
+} {} {}} C:/Users/amel/Desktop/semestre2/vhdl/fsm1.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/amel/Desktop/semestre2/vhdl/fsm1.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity control_unit1
+-- Compiling architecture fsm of control_unit1
+
+} {} {}} C:/Users/amel/Desktop/semestre2/vhdl/compteur_programme.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/amel/Desktop/semestre2/vhdl/compteur_programme.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity pc
+-- Compiling architecture Behavioral of pc
+
+} {} {}} C:/Users/amel/Desktop/semestre2/vhdl/FMS2.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/amel/Desktop/semestre2/vhdl/FMS2.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity FSM2
+-- Compiling architecture structural of FSM2
+
+} {} {}} C:/Users/amel/Desktop/semestre2/vhdl/tri_state_buffer.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/amel/Desktop/semestre2/vhdl/tri_state_buffer.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity tri_state_buffer
+-- Compiling architecture Behavioral of tri_state_buffer
+
+} {} {}} C:/Users/amel/Desktop/semestre2/vhdl/nand.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/amel/Desktop/semestre2/vhdl/nand.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity nandgate
+-- Compiling architecture behavior of nandgate
+
+} {} {}} C:/Users/amel/Desktop/semestre2/vhdl/test_mux.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/amel/Desktop/semestre2/vhdl/test_mux.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity test_mux
+-- Compiling architecture testmux of test_mux
+
+} {} {}} C:/Users/amel/Desktop/semestre2/vhdl/FSM4.vhd {0 {vcom -work work -2002 -explicit -stats=none C:/Users/amel/Desktop/semestre2/vhdl/FSM4.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity control_unit2
+-- Compiling architecture Behavioral of control_unit2
+** Error: C:/Users/amel/Desktop/semestre2/vhdl/FSM4.vhd(215): near "IEEE": (vcom-1576) expecting ';'.
+
+} {9.0 10.0} {}} C:/Users/amel/Desktop/semestre2/vhdl/registre_dinstruction.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/amel/Desktop/semestre2/vhdl/registre_dinstruction.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity ir
+-- Compiling architecture Behavioral of ir
+
+} {} {}} C:/Users/amel/Desktop/semestre2/vhdl/sequencer.vhd {1 {vcom -work work -2002 -explicit -stats=none C:/Users/amel/Desktop/semestre2/vhdl/sequencer.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 10.5b Compiler 2016.10 Oct  5 2016
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity sequencer
+-- Compiling architecture Behavioral of sequencer
+
+} {} {}}
